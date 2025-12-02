@@ -1,0 +1,32 @@
+{
+	"folders": [
+		{
+			"path": "../Test Project"
+		},
+		{
+			"name": "Test 2",
+			"path": "../Test 2"
+		},
+		{
+			"name": "project 2",
+			"path": "../project 2"
+		},
+		{
+			"name": "code for display sensors",
+			"path": "../code for display sensors"
+		},
+		{
+			"name": "complete",
+			"path": "../complete"
+		},
+		{
+			"name": "new complete project",
+			"path": "../new complete project"
+		},
+		{
+			"name": "new overall project",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
